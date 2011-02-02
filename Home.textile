@@ -1,6 +1,12 @@
+1. First, clone the repository using:
+
+git clone git@github.com:avitus/Memverse.git
+
+2. Create a MySQL database called 'memverse_development' on your local machine.
+
 After creating DB but before running migrations:
 
-# Create a database.yml file with the following:
+3. Create a database.yml file with the following:
 
 development:
   adapter: mysql2
@@ -13,6 +19,6 @@ development:
   socket: /var/run/mysqld/mysqld.sock  
   reconnect: true
 
-# rake bloggity:bootstrap_db
-# mysql -u root -p[password] -hmysql.[domainname].com memverse_development < iso_country_list.sql
-# mysql -u root -p[password] -hmysql.[domainname].com memverse_development < iso_us_states.sql
+4. rake bloggity:bootstrap_db
+5. mysql -u root -p[password] -hmysql.[domainname].com memverse_development < iso_country_list.sql
+6. mysql -u root -p[password] -hmysql.[domainname].com memverse_development < iso_us_states.sql
