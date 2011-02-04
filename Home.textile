@@ -1,14 +1,14 @@
- 1.  First, clone the repository using:
+1.  First, clone the repository using:
 
 git clone git@github.com:avitus/Memverse.git
 
- 2.  Run 'bundle install'
+2.  Run 'bundle install'
 
- 3.  Create a MySQL database called 'memverse_development' on your local machine.
+3.  Create a MySQL database called 'memverse_development' on your local machine.
 
 After creating DB but before running migrations:
 
- 4.  Create a database.yml file with the following:
+4.  Create a database.yml file with the following:
 
 development:
   adapter: mysql2
@@ -21,10 +21,9 @@ development:
   socket: /var/run/mysqld/mysqld.sock  
   reconnect: true
 
-
- 5.  mysql -u root -p[password] memverse_development < iso_country_list.sql
- 6.  mysql -u root -p[password] memverse_development < iso_us_states.sql
- 7.  mysql -u root -p[password] memverse_development < memverse_quests.sql
- 8.  rake db:migrate
- 9. rake bloggity:bootstrap_db
+5.  mysql -u root -p[password] memverse_development < iso_country_list.sql
+6.  mysql -u root -p[password] memverse_development < iso_us_states.sql
+7.  mysql -u root -p[password] memverse_development < memverse_quests.sql
+8.  rake db:migrate
+9. rake bloggity:bootstrap_db
 10. rake bloggity:bootstrap_bloggity_assets
