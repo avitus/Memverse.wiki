@@ -26,3 +26,4 @@ development:
 6.  mysql -u root -p[password] memverse_development < iso_country_list.sql
 7.  mysql -u root -p[password] memverse_development < iso_us_states.sql
 8.  mysql -u root -p[password] memverse_development < memverse_quests.sql
+9.  rake db:migrate
