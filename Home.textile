@@ -21,9 +21,8 @@ development:
   socket: /var/run/mysqld/mysqld.sock  
   reconnect: true
 
-5.  mysql -u root -p[password] memverse_development < iso_country_list.sql
-6.  mysql -u root -p[password] memverse_development < iso_us_states.sql
-7.  mysql -u root -p[password] memverse_development < memverse_quests.sql
-8.  rake db:migrate
-9. rake bloggity:bootstrap_db
-10. rake bloggity:bootstrap_bloggity_assets
+5. mysql -u root -p[password] memverse_development < iso_country_list.sql
+6. mysql -u root -p[password] memverse_development < iso_us_states.sql
+7. rake db:migrate
+8. rake bloggity:bootstrap_db
+9. rake bloggity:bootstrap_bloggity_assets
