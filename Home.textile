@@ -26,3 +26,5 @@ development:
 7. rake db:migrate
 8. rake bloggity:bootstrap_db
 9. rake bloggity:bootstrap_bloggity_assets
+10. mysql -u root -p[password] memverse_development < memverse_quests.sql
+11. mysql -u root -p[password] memverse_development < final_verses.sql
