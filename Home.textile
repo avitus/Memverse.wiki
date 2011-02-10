@@ -27,4 +27,4 @@ development:
 8. rake bloggity:bootstrap_db
 9. rake bloggity:bootstrap_bloggity_assets
 10. mysql -u root -p[password] memverse_development < memverse_quests.sql
-11. mysql -u root -p[password] memverse_development < final_verses.sql
+11. Visit /admin/get_last_verse_data to populate the FinalVerse table.
