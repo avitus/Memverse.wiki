@@ -1,3 +1,5 @@
+Below are directions for setting up Memverse on a local machine. If you use Windows, the easiest way to do this is probably to install VMware Player (there are free and paid versions) or Oracle's VirtualBox. Using one of these virtualization software or something like them, you can setup a virtual Linux computer. For information on how to setup Ubuntu (virtual or otherwise) to work with rails development, please see this useful article: [[http://ryanbigg.com/2010/12/ubuntu-ruby-rvm-rails-and-you/]].
+
 1.  First, clone the repository using:
 
 git clone git@github.com:avitus/Memverse.git
