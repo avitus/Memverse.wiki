@@ -10,6 +10,6 @@ Once you have setup Memverse on your local machine and have ssh access to a sub-
 
 5. Add a database.yml file with proper settings to shared/config folder.
 
-6. Run "cap [insert stage name here: e.g., dev3] deploy:cold" to deploy your application for the first time. In the future, you will omit the ":cold" part.
+6. Run "cap [insert stage name here: e.g., dev3] deploy:cold" to deploy your application for the first time. In the future, you will omit the ":cold" part. If you run into any issues with Capistrano that says it failed running a command which including bundle install, try getting an ssh command line to your current directory and run "bundle install --deployment". This has solved the issue for us several times.
 
 This article is a work in progress. More information coming soon.
