@@ -1,0 +1,15 @@
+Once you have setup Memverse on your local machine and have ssh access to a sub-domain of memverse.com, you can deploy with Capistrano. Make sure that the capistrano and capistrano-ext gems are setup locally.
+
+1. Edit the config/deploy.rb to include a new stage in the set :stages settings.
+
+2. In the config/deploy folder add a new .rb file with a filename the same as the stage you have setup. So if you added a stage called dev3 in step 1, you will need to create a file in config/deploy called dev3.rb. You can use the existing files as guidelines for setting up yours.
+
+3. You will need to setup your remote server to use the latest version of RubyGems. We will have more information on this soon.
+
+4. Run "cap [insert stage name here: e.g., dev3] deploy:setup" to setup the environment to work with capistrano
+
+5. Add a database.yml file with proper settings to shared/config folder.
+
+6. Run "cap [insert stage name here: e.g., dev3] deploy:cold" to deploy your application for the first time. In the future, you will omit the ":cold" part.
+
+This article is a work in progress. More information coming soon.
