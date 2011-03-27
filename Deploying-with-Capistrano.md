@@ -22,4 +22,6 @@ Once you have setup Memverse on your local machine and have ssh access to a sub-
 
 8. While the local setup directions tell you how to rake the database properly, we have found that this sometimes fails on the server and prefer to use rake db:schema:load, which seems to work better.
 
+9. Visit /admin/get_last_verse_data to populate the FinalVerse table.
+
 This article is a work in progress. More information coming soon.
