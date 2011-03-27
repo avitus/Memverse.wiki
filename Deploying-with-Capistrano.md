@@ -13,8 +13,11 @@ Once you have setup Memverse on your local machine and have ssh access to a sub-
 6. Run "cap [insert stage name here: e.g., dev3] deploy:cold" to deploy your application for the first time. In the future, you will omit the ":cold" part. If you run into any issues with Capistrano that says it failed running a command which including bundle install, try getting an ssh command line to your current directory and run "bundle install --deployment". This has solved the issue for us several times.
 
 7. Run the following commands from your current directory:
+
    a. mysql -u [username] -p[password] memverse_development < iso_country_list.sql
+
    b. mysql -u [username] -p[password] memverse_development < iso_us_states.sql
+
    c. mysql -u [username] -p[password] memverse_development < memverse_quests.sql
 
 8. While the local setup directions tell you how to rake the database properly, we have found that this sometimes fails on the server and prefer to use rake db:schema:load, which seems to work better.
