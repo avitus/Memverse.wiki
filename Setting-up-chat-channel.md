@@ -1,17 +1,17 @@
-1. Install node.js
+## Install [Node.js](https://github.com/joyent/node/wiki/Installation)
 
-2. Install redis
+## Install redis
 
-3. Install Juggernaut
+## Install Juggernaut
 
 'curl http://npmjs.org/install.sh | sh'    # First install npm
 npm install juggernaut
 gem install juggernaut
 
-4. Start Redis
+## Start Redis
 
 'redis-server'
 
-5. Start Juggernaut
+## Start Juggernaut
 
 'juggernaut'
