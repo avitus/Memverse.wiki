@@ -1,6 +1,6 @@
 ## Install [Node.js](https://github.com/joyent/node/wiki/Installation) and NPM
 
-## Install [http://redis.io/download](Redis)
+## Install [Redis](http://redis.io/download)
 
 ## Install Juggernaut
 
