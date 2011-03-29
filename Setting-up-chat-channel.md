@@ -4,7 +4,7 @@
 
 ## Install Juggernaut
 
-'curl http://npmjs.org/install.sh | sh'    # First install npm
+curl http://npmjs.org/install.sh | sh
 npm install juggernaut
 gem install juggernaut
 
