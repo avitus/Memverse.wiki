@@ -20,5 +20,3 @@ gem install juggernaut
 To start in production environment use:
 
 nohup sudo ./node ../lib/node/.npm/juggernaut/2.0.2/package/server.js &
-
-There is a helpful article here as well: [[https://github.com/maccman/juggernaut]]
