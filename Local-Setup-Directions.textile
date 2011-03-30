@@ -29,4 +29,5 @@ development:
 8. rake db:migrate
 9. rake bloggity:bootstrap_db
 10. rake bloggity:bootstrap_bloggity_assets
-11. Visit /admin/get_last_verse_data to populate the FinalVerse table.
+11. Setup the chat channel per directions on this page: [[Setting up chat channel]]
+12. Visit /admin/get_last_verse_data to populate the FinalVerse table.
