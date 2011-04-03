@@ -6,8 +6,7 @@
 
 npm install juggernaut  
 
-gem install juggernaut  
-
+bundle install (Juggernaut is added in Gemfile)
 
 ## Start Redis
 
