@@ -1,4 +1,4 @@
-Redeploy to start searchd
+Redeploy to start searchd or ssh into server and 'rake ts:start RAILS_ENV=production'
 
 Login as root user:
 
