@@ -8,6 +8,8 @@ git clone git@github.com:avitus/Memverse.git
 
 3.  Create a MySQL database called 'memverse_development' on your local machine.
 
+mysqladmin -u root -p create memverse_development
+
 After creating DB but before running migrations:
 
 4.  Create a database.yml file with the following:
