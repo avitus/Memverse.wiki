@@ -2,6 +2,8 @@ Redeploy to start searchd or ssh into server and 'rake ts:start RAILS_ENV=produc
 
 Login as root user:
 
+memcached -vv
+
 redis-2.2.2/src/redis-server redis-2.2.2/redis.conf &
 
 cd ~/local/node/bin
