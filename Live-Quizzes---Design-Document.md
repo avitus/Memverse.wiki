@@ -45,8 +45,10 @@ Juggernaut will receive responses, score response, and respond with updated scor
 * t.string      answer_c
 * t.string      answer_d
 
-### Passage Table
+### Passage Table (Maybe this is overkill ... we can just store 'Rom 5:1-5' as a passage in the Quiz table and parse as needed)
 
-
+* t.integer     start_vs       -- Uberverse ID
+* t.integer     end_vs         -- Uberverse ID
+* t.string      passage        -- readable passage description e.g. Romans 5:1-5
 
 
