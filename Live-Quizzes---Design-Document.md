@@ -44,6 +44,7 @@ Juggernaut will receive responses, score response, and respond with updated scor
 * t.string      answer_b
 * t.string      answer_c
 * t.string      answer_d
+* t.string      correct_choice -- e.g. 'b'
 
 ### Passage Table (Maybe this is overkill ... we can just store 'Rom 5:1-5' as a passage in the Quiz table and parse as needed)
 
@@ -51,4 +52,7 @@ Juggernaut will receive responses, score response, and respond with updated scor
 * t.integer     end_vs         -- Uberverse ID
 * t.string      passage        -- readable passage description e.g. Romans 5:1-5
 
+#### Maybe handle passages as follows:
+
+Represent passage as string: 'John 3:16-18' and have a method to parse and return block of text. This is probably the best way and easiest to enter.
 
