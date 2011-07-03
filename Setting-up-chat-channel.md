@@ -11,6 +11,10 @@ bundle install (Juggernaut is added in Gemfile)
 ## Start Redis
 
 'redis-server'
+ 
+or
+
+~/redis-2.2.2/src/redis-server (on local machine)
 
 ## Start Juggernaut
 
