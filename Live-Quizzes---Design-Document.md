@@ -26,24 +26,24 @@ Juggernaut will receive responses, score response, and respond with updated scor
 
 ### Quiz Table
 
-t.integer     user_id        -- the quiz creator
-t.string      name
-t.text        description
-t.integer     num_questions  -- total number of questions
+* t.integer     user_id        -- the quiz creator
+* t.string      name
+* t.text        description
+* t.integer     num_questions  -- total number of questions
 
 ### Quiz Questions Table
 
-t.integer     quiz_id
-t.integer     question_num
-t.string      question_type  -- [ passage, reference, choice ]
+* t.integer     quiz_id
+* t.integer     question_num
+* t.string      question_type  -- [ passage, reference, choice ]
 
-t.integer     passage_id     -- extract either passage or reference for first two types of questions
+* t.integer     passage_id     -- extract either passage or reference for first two types of questions
 
-t.text        question_text  -- for multiple choice questions
-t.string      answer_a       -- multiple choice answers
-t.string      answer_b
-t.string      answer_c
-t.string      answer_d
+* t.text        question_text  -- for multiple choice questions
+* t.string      answer_a       -- multiple choice answers
+* t.string      answer_b
+* t.string      answer_c
+* t.string      answer_d
 
 ### Passage Table
 
