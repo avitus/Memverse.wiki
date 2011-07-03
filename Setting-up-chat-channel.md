@@ -4,6 +4,8 @@ Read [[https://github.com/isaacs/npm/blob/master/doc/faq.md#readme]]
 
 ## Install [Redis](http://redis.io/download)
 
+Read [[http://jimneath.org/2011/03/24/using-redis-with-ruby-on-rails.html]]
+
 ## Install Juggernaut
 
 npm install juggernaut -g (-g flag installs globally) 
