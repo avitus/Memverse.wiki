@@ -10,6 +10,7 @@
 * Automated scoring according to Bible Bee rules
 * Chat
 * Completely automated i.e. no need for Quiz master at time of quiz
+* Any quiz can be started by a single user at any time
 
 ## Proposed solution
 
@@ -30,6 +31,7 @@ Juggernaut will receive responses, score response, and respond with updated scor
 * t.string      name
 * t.text        description
 * t.integer     num_questions  -- total number of questions
+* t.datetime    start_time     -- date and time quiz will next start automatically.
 
 ### Quiz Questions Table
 
