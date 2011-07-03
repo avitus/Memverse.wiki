@@ -22,6 +22,7 @@
 All users will connect to live-quiz channel
 Juggernaut will publish questions at specific intervals ... not yet sure how to do this
 Juggernaut will receive responses, score response, and respond with updated scoreboard
+Live data can be stored in either Redis or Memcached
 
 ## Data structure
 
