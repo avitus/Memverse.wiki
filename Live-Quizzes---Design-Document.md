@@ -5,6 +5,7 @@
 * Real-time and synchronous
 * Support for up to 200 simultaneous users
 * Three types of questions: a) Ref -> Passage b) Passage -> Ref c) 4-way multiple choice
+* Support for multiple translations based on chosen translation from user.
 * Live Scoreboard
 * Automated scoring according to Bible Bee rules
 * Chat
