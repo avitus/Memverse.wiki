@@ -2,7 +2,7 @@
 
 ## Scope
 
-* Real-time and synchronous
+* Real-time and synchronous (possibly allow for answering of prior questions, but only one answer per question)
 * Support for up to 200 simultaneous users
 * Three types of questions: a) Ref -> Passage b) Passage -> Ref c) 4-way multiple choice
 * Support for multiple translations based on chosen translation from user.
