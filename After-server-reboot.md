@@ -8,6 +8,8 @@ If problems starting searchd then try:
 
 'rake ts:config RAILS_ENV=production'
 
+***
+
 Login as root user:
 
 memcached -vv
