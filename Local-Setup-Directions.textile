@@ -1,35 +1,27 @@
 Below are directions for setting up Memverse on a local machine. If you use Windows, the easiest way to do this is probably to install VMware Player (there are free and paid versions) or Oracle's VirtualBox. Using one of these virtualization software or something like them, you can setup a virtual Linux computer. For information on how to setup Ubuntu (virtual or otherwise) to work with rails development, please see this useful article: [[http://ryanbigg.com/2010/12/ubuntu-ruby-rvm-rails-and-you/]].
 
-1.  First, clone the repository using:
-
+# First, clone the repository using:
 git clone git@github.com:avitus/Memverse.git
-
-2.  Run 'bundle install'
-
-3.  Create a MySQL database called 'memverse_development' on your local machine.
-
+# Run 'bundle install'
+# Create a MySQL database called 'memverse_development' on your local machine.
 mysqladmin -u root -p create memverse_development
-
 After creating DB but before running migrations:
-
-4.  Create a database.yml file with the following:
-
-development:
-  adapter: mysql2
-  encoding: utf8
-  database: memverse_development
-  username: root
-  password: [your password]
-  pool: 5
-  host: localhost
-  socket: /var/run/mysqld/mysqld.sock  
-  reconnect: true
-
-5. mysql -u root -p[password] memverse_development < iso_country_list.sql
-6. mysql -u root -p[password] memverse_development < iso_us_states.sql
-7. mysql -u root -p[password] memverse_development < memverse_quests.sql
-8. rake db:migrate
-9. rake bloggity:bootstrap_db
-10. rake bloggity:bootstrap_bloggity_assets
-11. Setup the chat channel per directions on this page: [[Setting up chat channel]]
-12. Visit /admin/get_last_verse_data to populate the FinalVerse table.
+# Create a database.yml file with the following:
+  development:
+    adapter: mysql2
+    encoding: utf8
+    database: memverse_development
+    username: root
+    password: [your password]
+    pool: 5
+    host: localhost
+    socket: /var/run/mysqld/mysqld.sock  
+    reconnect: true
+# mysql -u root -p[password] memverse_development < iso_country_list.sql
+# mysql -u root -p[password] memverse_development < iso_us_states.sql
+# mysql -u root -p[password] memverse_development < memverse_quests.sql
+# rake db:migrate
+# rake bloggity:bootstrap_db
+# rake bloggity:bootstrap_bloggity_assets
+# Setup the chat channel per directions on this page: [[Setting up chat channel]]
+# Visit /admin/get_last_verse_data to populate the FinalVerse table
