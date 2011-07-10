@@ -25,3 +25,5 @@ After creating DB but before running migrations:
 # rake bloggity:bootstrap_bloggity_assets
 # Setup the chat channel per directions on this page: [[Setting up chat channel]]
 # Visit /admin/get_last_verse_data to populate the FinalVerse table
+
+Note: If you are having trouble registering while on your local machine, try commenting out the code for sending the activation emails.
