@@ -1,4 +1,4 @@
-Once you have setup Memverse on your local machine and have ssh access to a sub-domain of memverse.com, you can deploy with Capistrano. Make sure that the capistrano and capistrano-ext gems are setup locally. We had to run "gem unpack capistrano-ext" from the Memverse folder.
+Once you have setup Memverse on your local machine and have ssh access to a sub-domain of memverse.com, you can deploy with Capistrano. Make sure that the capistrano and capistrano-ext gems are setup locally. You may need to unpack version 1.2.1 of the gem from the vendor/gems folder.
 
 1. Edit the config/deploy.rb to include a new stage in the set :stages settings.
 
