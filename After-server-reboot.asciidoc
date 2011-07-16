@@ -3,14 +3,15 @@ Redeploy to start searchd
 or 
 
 ssh into server and 
+
     
     rake ts:start RAILS_ENV=production
 
 If problems starting searchd then try:
 
+
     rake ts:config RAILS_ENV=production
 
-***
 
 Login as root user:
 
