@@ -36,3 +36,9 @@ Lets check that it installed
     npm --version
 
 Current NPM version is 1.0.17
+
+To install latest version of Juggernaut 2 (currently 2.0.5) with latest socket.io (currently 0.7.3). This is necessary because NPM currently has 0.6.3 version of socket.io so can't use 'npm install -g juggernaut' as usual.
+
+   git clone git://github.com/maccman/juggernaut.git 
+   cd juggernaut 
+   npm install -g .
