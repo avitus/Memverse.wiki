@@ -23,5 +23,6 @@ As regular user:
     forever start local/lib/node_modules/juggernaut/server.js
 
 Old method was to login as root user:
+
     cd ~/local/bin
     nohup ./node ../lib/node_modules/juggernaut &
