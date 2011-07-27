@@ -15,7 +15,7 @@ If problems starting searchd then try:
 
 Login as root user:
 
-    memcached -vv
+    memcached -vv (Seems to start automatically ... check with 'top')
     redis-2.2.2/src/redis-server redis-2.2.2/redis.conf &
 
 As regular user:
