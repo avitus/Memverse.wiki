@@ -18,7 +18,7 @@ Login as root user:
     memcached -vv (Seems to start automatically ... check with 'top')
     redis-2.2.2/src/redis-server redis-2.2.2/redis.conf &
 
-As regular user:
+As regular user (only after starting redis):
 
     forever start local/lib/node_modules/juggernaut/server.js
 
