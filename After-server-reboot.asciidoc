@@ -26,3 +26,5 @@ Old method was to login as root user:
 
     cd ~/local/bin
     nohup ./node ../lib/node_modules/juggernaut &
+
+How to launch services at boot: http://embraceubuntu.com/2005/09/07/adding-a-startup-script-to-be-run-at-bootup/
