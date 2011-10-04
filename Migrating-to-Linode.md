@@ -1,5 +1,9 @@
 Steps to Migrate from Dreamhost to Linode
 
+0. Drop existing database
+
+    > bundle exec rake db:drop RAILS_ENV=production
+
 1. Create new DB on Linode
 
     > mysqladmin -u root -p create memverse_production
@@ -12,5 +16,6 @@ Steps to Migrate from Dreamhost to Linode
 
 2. Migrate database
 
+    > bundle exec rake db:drop RAILS_ENV=production
 
 
