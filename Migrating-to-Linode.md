@@ -18,4 +18,4 @@ Steps to Migrate from Dreamhost to Linode
 
     > bundle exec rake db:drop RAILS_ENV=production
 
-
+3. Create admin users
