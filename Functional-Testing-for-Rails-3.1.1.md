@@ -14,6 +14,10 @@
 
 # Accuracy Test
 
+# Live Quiz
+1. Scoring
+2. Commenting
+
 # Blog
 
 ## Blog Posts
