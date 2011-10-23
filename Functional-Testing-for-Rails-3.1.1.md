@@ -2,6 +2,10 @@
 1. Registration email
 2. Activation
 
+# Users
+1. Updating profile
+2. Referrals
+
 # Login
 
 # Memorization
