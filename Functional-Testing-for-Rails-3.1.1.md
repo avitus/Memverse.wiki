@@ -27,6 +27,7 @@
 ## Blog Posts
 1. New blog post
 2. Edit blog post
+3. Blog search
 
 ## Blog Comments
 1. New blog comment
