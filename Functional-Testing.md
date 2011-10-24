@@ -1,3 +1,5 @@
+# Functional Testing
+
 # New User Creation
 1. Registration email
 2. Activation
@@ -5,6 +7,11 @@
 # Users
 1. Updating profile
 2. Referrals
+
+# Memverses
+1. Add new tag
+2. Delete tag
+3. Add existing tag
 
 # Login
 
