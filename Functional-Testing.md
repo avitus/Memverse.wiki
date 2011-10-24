@@ -14,6 +14,7 @@
 1. Add new tag
 2. Delete tag
 3. Add existing tag
+4. Switch verse to/from 'Pending' <--> 'Learning/Memorized'
 
 # Tag Cloud
 1. Adding verses from tag cloud
