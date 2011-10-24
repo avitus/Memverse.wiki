@@ -13,6 +13,9 @@
 2. Delete tag
 3. Add existing tag
 
+# Tag Cloud
+1. Adding verses from tag cloud
+
 # Login
 
 # Memorization
