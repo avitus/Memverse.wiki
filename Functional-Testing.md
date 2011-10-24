@@ -3,6 +3,8 @@
 # New User Creation
 1. Registration email
 2. Activation
+3. Password change
+4. Forgotten password
 
 # Users
 1. Updating profile
