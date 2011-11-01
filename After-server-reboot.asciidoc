@@ -10,7 +10,7 @@ ssh into server and
 If problems starting searchd then try:
 
     bundle exec rake ts:index RAILS_ENV=production
-    bundle exec rake ts:config RAILS_ENV=production
+    bundle exec rake ts:config RAILS_ENV=production # probably not necessary as 'ts:index' generates config
 
 
 Login as root user:
