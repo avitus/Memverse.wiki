@@ -16,6 +16,6 @@ Steps to Migrate from Dreamhost to Linode
 
 2. Migrate database
 
-    > bundle exec rake db:drop RAILS_ENV=production
+    > bundle exec rake db:migrate RAILS_ENV=production
 
 3. Create admin users
