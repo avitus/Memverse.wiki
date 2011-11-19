@@ -1,3 +1,5 @@
+# On Dreamhost
+
     mkdir downloads
     cd downloads
     git clone https://github.com/joyent/node.git
@@ -42,3 +44,8 @@ To install latest version of Juggernaut 2 (currently 2.0.5) with latest socket.i
     git clone git://github.com/maccman/juggernaut.git
     cd juggernaut
     npm install -g .
+
+# On Linode
+
+Run the following script: http://apptob.org/
+Copy _socket_io_, _json_, and _juggernaut_ Javascript files into /app/assets folder from the Juggernaut repository.
