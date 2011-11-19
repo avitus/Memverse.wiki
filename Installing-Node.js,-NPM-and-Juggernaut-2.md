@@ -48,4 +48,5 @@ To install latest version of Juggernaut 2 (currently 2.0.5) with latest socket.i
 # On Linode
 
 Run the following script: http://apptob.org/
+
 Copy _socket_io_, _json_, and _juggernaut_ Javascript files into /app/assets folder from the Juggernaut repository.
