@@ -12,7 +12,7 @@ Steps to Migrate from Dreamhost to Linode
 
     mysql> exit;
 
-    > mysql -p -h localhost memverse_production < memverse_production_10-03-2011.sql
+    > mysql -p -h localhost memverse_production < memverse_production_11-20-2011.sql
 
 2. Migrate database
 
