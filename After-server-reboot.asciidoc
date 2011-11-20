@@ -15,7 +15,9 @@ If problems starting searchd then try:
 
 Login as root user:
 
-    memcached -vv (Seems to start automatically ... check with 'top')
+    DH:   memcached -vv (Seems to start automatically ... check with 'top')
+    Lion: memcached -d
+
     DH:   redis-2.2.2/src/redis-server redis-2.2.2/redis.conf &
     Lion: sudo /etc/init.d/redis-server start &
 
