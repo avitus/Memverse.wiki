@@ -25,7 +25,7 @@ Login as root user:
 As regular user (only after starting redis):
 
     DH:   forever start local/lib/node_modules/juggernaut/server.js
-    Lion: ~/juggernaut
+    Lion: forever start /usr/local/bin/juggernaut
 
 Old method was to login as root user:
 
