@@ -1,4 +1,4 @@
-= tldr;
+= tldr
 
     memcached -d
     sudo /etc/init.d/redis-server start &
