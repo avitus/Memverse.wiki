@@ -1,18 +1,18 @@
-# tldr;
+= tldr;
 
-### As root
+=== As root
 
     memcached -d
     sudo /etc/init.d/redis-server start &
 
-### As regular user
+=== As regular user
 
     bundle exec rake ts:index RAILS_ENV=production
     bundle exec rake ts:start RAILS_ENV=production
     forever start /usr/local/bin/juggernaut
     sudo /etc/init.d/newrelic-sysmond start
 
-# Full explanation
+= Full explanation
 
 Redeploy to start searchd 
 
