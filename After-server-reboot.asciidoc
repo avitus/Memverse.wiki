@@ -1,3 +1,19 @@
+# tldr;
+
+### As root
+
+    memcached -d
+    sudo /etc/init.d/redis-server start &
+
+### As regular user
+
+    bundle exec rake ts:index RAILS_ENV=production
+    bundle exec rake ts:start RAILS_ENV=production
+    forever start /usr/local/bin/juggernaut
+    sudo /etc/init.d/newrelic-sysmond start
+
+# Full explanation
+
 Redeploy to start searchd 
 
 or 
@@ -27,9 +43,5 @@ As regular user (only after starting redis):
     DH:   forever start local/lib/node_modules/juggernaut/server.js
     Lion: forever start /usr/local/bin/juggernaut
 
-Old method was to login as root user:
-
-    cd ~/local/bin
-    nohup ./node ../lib/node_modules/juggernaut &
 
 How to launch services at boot: http://embraceubuntu.com/2005/09/07/adding-a-startup-script-to-be-run-at-bootup/
