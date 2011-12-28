@@ -26,6 +26,6 @@ After creating DB but before running migrations:
 # Setup the chat channel per directions on this page: [[Setting up chat channel]]
 # Add yourself as an administrator: First, in mysql, run 'INSERT INTO roles VALUES (1, "admin");' then run 'INSERT INTO roles_users VALUES (1, 1);' The first command adds the role with the ID of 1 and the value of "admin"; the second gives the role ID of 1 to the user with the ID of 1. You can adapt these commands as needed.
 # Visit /utils/get_last_verse_data to populate the FinalVerse table
-# Visit /utils/update_popular_verses to load popular verses.
+# Visit /add_verse to add a verse, and then visit /utils/update_popular_verses to load popular verses.
 
 Note: If you are having trouble registering a new user while on your local machine, try commenting out the code for sending the activation emails in the user_observer model.
