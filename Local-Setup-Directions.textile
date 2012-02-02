@@ -20,7 +20,7 @@ After creating DB but before running migrations:
 # mysql -u root -p[password] memverse_development < iso_country_list.sql
 # mysql -u root -p[password] memverse_development < iso_us_states.sql
 # mysql -u root -p[password] memverse_development < memverse_quests.sql
-# rake db:migrate (Alex found it easier to do "rake db:schema:load" and then skip the next two steps")
+# rake db:migrate
 # rake bloggity:bootstrap_db
 # rake bloggity:bootstrap_bloggity_assets
 # Setup the chat channel per directions on this page: [[Setting up chat channel]]
