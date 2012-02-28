@@ -1,14 +1,14 @@
-# Functional Testing
+# Functional Testing ('x' = complete)
 
 # New User Creation
-1. Registration email
-2. Activation
-3. Password change
-4. Forgotten password
+x 1. Registration email 
+x 2. Activation
+x 3. Password change
+x 4. Forgotten password
 
 # Users
 1. Updating profile
-2. Referrals
+x 2. Referrals
 
 # Memverses
 1. Add new tag
@@ -20,6 +20,9 @@
 1. Adding verses from tag cloud
 
 # Login
+
+x 1. Login for brand new user
+x 2. Login for existing user
 
 # Memorization
 
