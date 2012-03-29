@@ -8,7 +8,7 @@ Read [[http://jimneath.org/2011/03/24/using-redis-with-ruby-on-rails.html]]
 
 ## Install Juggernaut
 
-npm install juggernaut -g (-g flag installs globally) 
+npm install -g juggernaut (-g flag installs globally) 
 
 bundle install (Juggernaut is added in Gemfile)
 
