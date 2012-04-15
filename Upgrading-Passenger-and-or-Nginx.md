@@ -14,6 +14,6 @@ Steps to upgrade Passenger:
 
 Restart Nginx
 
-1. kill -HUP $( cat /opt/nginx/logs/nginx.pid ) -- if no change to Nginx and only reloading nginx.conf
+1. kill -HUP $( cat /opt/nginx/logs/nginx.pid ) -- if no change to Nginx and only reloading nginx.conf (This seems to regularly crash server!)
 2. reboot server if Nginx was upgraded
 
