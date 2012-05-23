@@ -1,7 +1,7 @@
 First, check for update to Nginx source code
 
 1. cd /opt/
-2. wget http://nginx.org/download/nginx-1.0.10.tar.gz  (Check version number)
+2. wget http://nginx.org/download/nginx-1.2.0.tar.gz  (Check version number, was 1.2.0 as of May 2012)
 3. tar -zxvf nginx*
 
 Steps to upgrade Passenger:
