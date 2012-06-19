@@ -25,3 +25,7 @@ or
 On server: look into [[http://kevin.vanzonneveld.net/techblog/article/run_nodejs_as_a_service_on_ubuntu_karmic/]]
 
 'juggernaut'
+
+## Start roster
+
+'ruby script/roster'
