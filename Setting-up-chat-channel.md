@@ -28,4 +28,4 @@ On server: look into [[http://kevin.vanzonneveld.net/techblog/article/run_nodejs
 
 ## Start roster
 
-'ruby script/roster'
+'bundle exec rake roster:start RAILS_ENV=production'
