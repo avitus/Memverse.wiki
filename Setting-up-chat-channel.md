@@ -2,12 +2,12 @@
 
 On server: install from source with the following commands (note: this includes NPM, the package manager for Node.js)
 
-wget http://nodejs.org/dist/v0.8.1/node-v0.8.1.tar.gz (get latest version from nodejs.org)
-tar -zxf node-v0.8.1.tar.gz
-cd node-v0.8.1
-./configure
-make
-sudo make install
+1. wget http://nodejs.org/dist/v0.8.1/node-v0.8.1.tar.gz (get latest version from nodejs.org)
+2. tar -zxf node-v0.8.1.tar.gz
+3. cd node-v0.8.1
+4. ./configure
+5. make
+6. sudo make install
 
 ## Install [Redis](http://redis.io/download)
 
