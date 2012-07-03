@@ -21,6 +21,10 @@ On server: sudo npm install -g juggernaut (-g flag installs globally)
 
 bundle install (Juggernaut is added in Gemfile)
 
+## Update to Latest version of Forever
+
+npm install forever -g
+
 ## Start Redis
 
 'redis-server'
