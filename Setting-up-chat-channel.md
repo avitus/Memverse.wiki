@@ -1,6 +1,13 @@
 ## Install [Node.js](https://github.com/joyent/node/wiki/Installation) and NPM
 
-Read [[https://github.com/isaacs/npm/blob/master/doc/faq.md#readme]]
+On server: install from source with the following commands (note: this includes NPM, the package manager for Node.js)
+
+wget http://nodejs.org/dist/v0.8.1/node-v0.8.1.tar.gz (get latest version from nodejs.org)
+tar -zxf node-v0.8.1.tar.gz
+cd node-v0.8.1
+./configure
+make
+sudo make install
 
 ## Install [Redis](http://redis.io/download)
 
