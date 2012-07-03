@@ -9,7 +9,7 @@ On server: install from source with the following commands (note: this includes 
 5. make
 6. sudo make install
 
-Check installed versions with: _node -v_ and _npm-v_
+Check installed versions with: _'node -v'_ and _'npm-v'_
 
 ## Install [Redis](http://redis.io/download)
 
@@ -17,7 +17,7 @@ Read [[http://jimneath.org/2011/03/24/using-redis-with-ruby-on-rails.html]]
 
 ## Install Juggernaut
 
-npm install -g juggernaut (-g flag installs globally) 
+On server: sudo npm install -g juggernaut (-g flag installs globally) 
 
 bundle install (Juggernaut is added in Gemfile)
 
