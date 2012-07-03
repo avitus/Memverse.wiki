@@ -9,6 +9,8 @@ On server: install from source with the following commands (note: this includes 
 5. make
 6. sudo make install
 
+Check installed versions with: _node -v_ and _npm-v_
+
 ## Install [Redis](http://redis.io/download)
 
 Read [[http://jimneath.org/2011/03/24/using-redis-with-ruby-on-rails.html]]
