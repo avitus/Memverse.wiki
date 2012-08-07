@@ -11,6 +11,11 @@ On server: install from source with the following commands (note: this includes 
 5. make
 6. sudo make install
 
+On local machine:
+
+It is best to install node and npm globally into /usr/local/
+Following the instructions above seems to achieve this.
+
 Check installed versions with: _'node -v'_ and _'npm -v'_
 
 ## Install [Redis](http://redis.io/download)
