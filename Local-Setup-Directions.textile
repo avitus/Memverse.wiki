@@ -3,9 +3,7 @@ Below are directions for setting up Memverse on a local machine. If you use Wind
 # First, clone the repository using:
 git clone git@github.com:avitus/Memverse.git
 # Run 'bundle install'
-# Create a MySQL database called 'memverse_development' on your local machine.
-mysqladmin -u root -p create memverse_development
-After creating DB but before running migrations:
+
 # Create a database.yml file with the following:
   development:
     adapter: mysql2
@@ -17,6 +15,13 @@ After creating DB but before running migrations:
     host: localhost
     socket: /var/run/mysqld/mysqld.sock  
     reconnect: true
+
+# Run 'rake db:setup'
+
+# Create a MySQL database called 'memverse_development' on your local machine.
+mysqladmin -u root -p create memverse_development
+After creating DB but before running migrations:
+
 # mysql -u root -p[password] memverse_development < iso_country_list.sql
 # mysql -u root -p[password] memverse_development < iso_us_states.sql
 # mysql -u root -p[password] memverse_development < memverse_quests.sql
