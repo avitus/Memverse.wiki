@@ -4,7 +4,7 @@
     bundle exec rake ts:index RAILS_ENV=production
     bundle exec rake ts:start RAILS_ENV=production
     forever start /usr/local/bin/juggernaut
-    sudo /etc/init.d/newrelic-sysmond start
+    sudo /etc/init.d/newrelic-sysmond start (seems to start automatically)
 
 ## Full explanation
 
