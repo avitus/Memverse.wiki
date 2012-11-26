@@ -18,9 +18,9 @@ git clone git@github.com:avitus/Memverse.git
 # Install redis and start 'redis-server' (Only necessary while running Split A/B testing)
 
 How to make Users on the Local Site Admins
-#First you find the object and save it in an object variable. (Example: @user = User.first or @user = User.where(:name => "Test").)
-#Then you change the admin attribute: @user.admin = true
-#Then you save changes: @user.save
+# First you find the object and save it in an object variable. (Example: @user = User.first or @user = User.where(:name => "Test").)
+# Then you change the admin attribute: @user.admin = true
+# Then you save changes: @user.save
 
 Old Instructions
 
