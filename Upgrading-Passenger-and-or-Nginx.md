@@ -1,16 +1,16 @@
 First, check for update to Nginx source code
 
 1. cd /opt/
-2. wget http://nginx.org/download/nginx-1.2.0.tar.gz  (Check version number, was 1.2.0 as of May 2012)
+2. sudo wget http://nginx.org/download/nginx-1.4.2.tar.gz  (Check version number, was 1.4.2 as of Aug 2013)
 3. tar -zxvf nginx*
 
 Steps to upgrade Passenger:
 
 1. sudo passenger-install-nginx-module
 2. Choose the following option 2. No: I want to customize my Nginx installation. (for advanced users)
-3. Source code is located at: /opt/nginx-1.0.10
+3. Source code is located at: /opt/nginx-1.4.2
 4. Use default prefix directory: /opt/nginx
-5. Add following modules: --with-http_gzip_static_module --with-http_ssl_module
+5. Add following modules: --with-http_gzip_static_module --with-http_ssl_module (now default)
 
 Restart Nginx
 
