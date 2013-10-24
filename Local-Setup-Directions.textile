@@ -15,6 +15,7 @@ git clone git@github.com:avitus/Memverse.git
     socket: /var/run/mysqld/mysqld.sock  
     reconnect: true
 # Run 'rake db:setup'
+# Run 'bundle exec rake utils:create_uberverses'
 # Install redis and start 'redis-server' (Only necessary while running Split A/B testing)
 
 How to make Users on the Local Site Admins
