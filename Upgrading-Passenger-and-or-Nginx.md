@@ -19,5 +19,5 @@ Restart Nginx
 
 Reload Nginx
 
-1. /etc/init.d/nginx reload
+1. /etc/init.d/nginx reload  <-- this is the preferred method as of Nov 2013
 
