@@ -1,11 +1,11 @@
 ## tldr
 
-    sudo memcached -u nobody -d -m 512
+    sudo memcached -u nobody -d -m 512  # Starts automatically as of Nov 2013
     bundle exec rake ts:index RAILS_ENV=production
     bundle exec rake ts:start RAILS_ENV=production
-    forever start /usr/local/bin/juggernaut
-    sudo /etc/init.d/newrelic-sysmond start (seems to start automatically)
 
+    Note: need to perform a deploy to start Sidekiq via Capistrano
+    
 ## Full explanation
 
 Redeploy to start searchd 
