@@ -1,4 +1,4 @@
-# Memverse API Documentation
+## Key resources
 
 The following is a list of the key models in the Memverse application that you are likely to consume:
 
