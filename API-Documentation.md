@@ -16,3 +16,11 @@ ProgressReport - a daily entry in the user's progress log
 
 https://github.com/applicake/doorkeeper/wiki/Authorization-Code-Flow
 
+## Development
+
+There is a rudimentary client which can be used to explore the API.
+
+https://github.com/avitus/doorkeeper-devise-client
+
+Start it on localhost:3001 (or any port other than the one the Memverse server is running on.) It will allow you to Oauth using Memverse and then explore the API.
+
