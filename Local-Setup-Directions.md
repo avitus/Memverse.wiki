@@ -5,6 +5,7 @@ Below are directions for setting up Memverse on a local machine. If you use Wind
 * Run 'bundle install'
 * Create a database.yml file with the following:
 
+===
     development:
       adapter: mysql2
       encoding: utf8
@@ -15,6 +16,7 @@ Below are directions for setting up Memverse on a local machine. If you use Wind
       host: localhost
       socket: /var/run/mysqld/mysqld.sock  
       reconnect: true
+
 
 * Run `rake db:setup`
 * Run `bundle exec rake utils:create_uberverses`
