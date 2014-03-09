@@ -24,3 +24,32 @@ https://github.com/avitus/doorkeeper-devise-client
 
 Start it on localhost:3001 (or any port other than the one the Memverse server is running on.) It will allow you to Oauth using Memverse and then explore the API.
 
+## Needs
+Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than this:
+    public static async Task<CookieContainer> AuthenticateWithCredentialsAsync()
+        {
+            var handler = new HttpClientHandler();
+            var httpClient = new HttpClient(handler);
+            var signInResult = await httpClient.GetAsync(
+                "http://www.memverse.com/users/sign_in",
+                HttpCompletionOption.ResponseContentRead).ConfigureAwait(false);
+
+            var tokenPrefix = @"name=""authenticity_token"" type=""hidden"" value=""";
+            var getRequestContents = await signInResult.Content.ReadAsStringAsync().ConfigureAwait(false);
+            var authenticity_token = getRequestContents.Substring(getRequestContents.IndexOf(tokenPrefix) + tokenPrefix.Length);
+            authenticity_token = authenticity_token.Substring(0, authenticity_token.IndexOf('"'));
+
+            var content = new FormUrlEncodedContent(new Dictionary<string, string>()
+                {
+                    { "utf8", "✓" },
+                    { "authenticity_token", authenticity_token},
+                    { "user[email]", "kayle.hinkle@gmail.com" },
+                    { "user[password]", "password" },
+                    { "user[remember_me]", "1" },
+                    { "commit", "" },
+                });
+
+            await httpClient.PostAsync("http://www.memverse.com/users/sign_in", content).ConfigureAwait(false);
+
+            return handler.CookieContainer;
+        }
