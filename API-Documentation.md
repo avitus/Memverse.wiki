@@ -25,7 +25,7 @@ https://github.com/avitus/doorkeeper-devise-client
 Start it on localhost:3001 (or any port other than the one the Memverse server is running on.) It will allow you to Oauth using Memverse and then explore the API.
 
 ## Needs
-Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than this:
+ * Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than scraping the login page:
 
 ```
  public static async Task<CookieContainer> AuthenticateWithCredentialsAsync()
@@ -55,3 +55,9 @@ Doorkeeper requires the user to be signed in to an active session.  We need an A
 
             return handler.CookieContainer;
         }
+```
+
+* Need API for registering new user - preferably without needing email authentication
+* Need API for associating existing account with Windows Live SSO 
+* Need to enable more than just the index/show actions for core controllers (users, memverses, etc.)
+* Scalability: Need API for viewing changed server data from last sync time.  Otherwise a user with 1000s of verses needs to retrieve all of them each time the app is started.
