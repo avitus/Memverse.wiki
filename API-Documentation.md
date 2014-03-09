@@ -61,3 +61,12 @@ Start it on localhost:3001 (or any port other than the one the Memverse server i
 * Need API for associating existing account with Windows Live SSO 
 * Need to enable more than just the index/show actions for core controllers (users, memverses, etc.)
 * Scalability: Need API for viewing changed server data from last sync time.  Otherwise a user with 1000s of verses needs to retrieve all of them each time the app is started.
+* Need client app with id of 07346b9a9cb572035f3d42fb2c734ba16400fd867634008ec5c4db98a0f8993b to be preauthorized without requiring extra user confirmation step
+```
+  # Under some circumstances you might want to have applications auto-approved,
+  # so that the user skips the authorization step.
+  # For example if dealing with trusted a application.
+  # skip_authorization do |resource_owner, client|
+  #   client.superapp? or resource_owner.admin?
+  # end
+```
