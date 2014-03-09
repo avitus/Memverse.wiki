@@ -26,7 +26,9 @@ Start it on localhost:3001 (or any port other than the one the Memverse server i
 
 ## Needs
 Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than this:
-    public static async Task<CookieContainer> AuthenticateWithCredentialsAsync()
+
+```
+ public static async Task<CookieContainer> AuthenticateWithCredentialsAsync()
         {
             var handler = new HttpClientHandler();
             var httpClient = new HttpClient(handler);
