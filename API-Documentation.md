@@ -14,7 +14,10 @@ ProgressReport - a daily entry in the user's progress log
 
 ## Authorization Code Flow
 
-https://github.com/applicake/doorkeeper/wiki/Authorization-Code-Flow
+Memverse currently supports two methods:
+
+1. https://github.com/applicake/doorkeeper/wiki/Authorization-Code-Flow
+2. https://github.com/applicake/doorkeeper/wiki/Using-Resource-Owner-Password-Credentials-flow
 
 ## Development
 
