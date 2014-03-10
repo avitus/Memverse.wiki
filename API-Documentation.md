@@ -25,7 +25,7 @@ https://github.com/avitus/doorkeeper-devise-client
 Start it on localhost:3001 (or any port other than the one the Memverse server is running on.) It will allow you to Oauth using Memverse and then explore the API.
 
 ## Needs
- * Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than scraping the login page:
+ * Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than scraping the login page.  This page might work as a start: https://github.com/applicake/doorkeeper/wiki/Using-Resource-Owner-Password-Credentials-flow
 
 ```
  public static async Task<CookieContainer> AuthenticateWithCredentialsAsync()
