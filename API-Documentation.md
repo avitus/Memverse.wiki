@@ -68,7 +68,8 @@ Start it on localhost:3001 (or any port other than the one the Memverse server i
 
 * Scalability: Need API for viewing changed server data from last sync time.  Otherwise a user with 1000s of verses needs to retrieve all of them each time the app is started. (ALV: Yikes!)
 
-* Need client app with id of 07346b9a9cb572035f3d42fb2c734ba16400fd867634008ec5c4db98a0f8993b to be preauthorized without requiring extra user confirmation step
+* Need client app with id of 07346b9a9cb572035f3d42fb2c734ba16400fd867634008ec5c4db98a0f8993b to be preauthorized without requiring extra user confirmation step (ALV: I'm not too sure how to do this. Is this to enable an admin client app?)
+
 ```
   # Under some circumstances you might want to have applications auto-approved,
   # so that the user skips the authorization step.
