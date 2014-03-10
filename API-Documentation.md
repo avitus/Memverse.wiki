@@ -60,10 +60,14 @@ Start it on localhost:3001 (or any port other than the one the Memverse server i
         }
 ```
 
-* Need API for registering new user - preferably without needing email authentication
-* Need API for associating existing account with Windows Live SSO 
-* Need to enable more than just the index/show actions for core controllers (users, memverses, etc.)
-* Scalability: Need API for viewing changed server data from last sync time.  Otherwise a user with 1000s of verses needs to retrieve all of them each time the app is started.
+* Need API for registering new user - preferably without needing email authentication (ALV: can we stick with email authentication for now? It's the only way we've been able to maintain our email reputation ... I will look into a way to not email mobile-only users if we need that)
+
+* Need API for associating existing account with Windows Live SSO
+
+* Need to enable more than just the index/show actions for core controllers (users, memverses, etc.) (ALV: I'll start working for now on creating & updating memverses)
+
+* Scalability: Need API for viewing changed server data from last sync time.  Otherwise a user with 1000s of verses needs to retrieve all of them each time the app is started. (ALV: Yikes!)
+
 * Need client app with id of 07346b9a9cb572035f3d42fb2c734ba16400fd867634008ec5c4db98a0f8993b to be preauthorized without requiring extra user confirmation step
 ```
   # Under some circumstances you might want to have applications auto-approved,
