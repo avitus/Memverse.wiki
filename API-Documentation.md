@@ -1,5 +1,7 @@
 ## Key resources
 
+Memverse uses the rocket_pants gem (https://github.com/Sutto/rocket_pants) to generate API responses:
+
 The following is a list of the key models in the Memverse application that you are likely to consume:
 
 User           - account information for individual user
