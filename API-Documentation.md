@@ -36,7 +36,7 @@ rails s -p 3001
 It will allow you to Oauth using Memverse and then explore the API.
 
 ## Needs
- * Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than scraping the login page.  This page might work as a start: https://github.com/applicake/doorkeeper/wiki/Using-Resource-Owner-Password-Credentials-flow (ALV: this should be implemented now ... seems to work in testing)
+ * Doorkeeper requires the user to be signed in to an active session.  We need an API to authenticate more easily than scraping the login page.  This page might work as a start: https://github.com/applicake/doorkeeper/wiki/Using-Resource-Owner-Password-Credentials-flow (ALV: this should be implemented now ... seems to work in testing) (KKH: change looks good, I'll try it out soon)
 
 ```
  public static async Task<CookieContainer> AuthenticateWithCredentialsAsync()
@@ -68,7 +68,7 @@ It will allow you to Oauth using Memverse and then explore the API.
         }
 ```
 
-* Need API for registering new user - preferably without needing email authentication (ALV: can we stick with email authentication for now? It's the only way we've been able to maintain our email reputation ... I will look into a way to not email mobile-only users if we need that)
+* Need API for registering new user - preferably without needing email authentication (ALV: can we stick with email authentication for now? It's the only way we've been able to maintain our email reputation ... I will look into a way to not email mobile-only users if we need that)(KKH: this is lower priority, just one extra button for a user to click when signing up)
 
 * Need API for associating existing account with Windows Live SSO
 
@@ -76,7 +76,7 @@ It will allow you to Oauth using Memverse and then explore the API.
 
 * Scalability: Need API for viewing changed server data from last sync time.  Otherwise a user with 1000s of verses needs to retrieve all of them each time the app is started. (ALV: Yikes!)
 
-* Need client app with id of 07346b9a9cb572035f3d42fb2c734ba16400fd867634008ec5c4db98a0f8993b to be preauthorized without requiring extra user confirmation step (ALV: I'm not too sure how to do this. Is this to enable an admin client app?)
+* Need client app with id of 07346b9a9cb572035f3d42fb2c734ba16400fd867634008ec5c4db98a0f8993b to be preauthorized without requiring extra user confirmation step (ALV: I'm not too sure how to do this. Is this to enable an admin client app?)(KKH: see https://github.com/applicake/doorkeeper/commit/0dda6d2325322aade7560ecb8419df4f319873df, might not be needed in the latest version of doorkeeper.  Otherwise, just doing a return true should be ok here.  This authorizes the mobile app to use the oauth access_token to read/update that user's memverses.  
 
 ```
   # Under some circumstances you might want to have applications auto-approved,
