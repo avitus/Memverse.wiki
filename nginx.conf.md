@@ -1,4 +1,4 @@
-Copy of nginx.conf with SSL support.
+Copy of current nginx.conf
 
     # redirect unencrypted to encrypted
 
@@ -19,10 +19,14 @@ Copy of nginx.conf with SSL support.
        return 301 https://www.memverse.com$request_uri;
 
        ssl on;
-       ssl_ciphers RC4:HIGH:!aNULL:!MD5;
+       ssl_ciphers ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AESGCM:RSA+AES:RSA+3DES:!aNULL:!MD5:!DSS:!AES256;
        ssl_prefer_server_ciphers on;
+       ssl_protocols SSLv3 TLSv1 TLSv1.1 TLSv1.2;
        ssl_certificate /etc/ssl/localcerts/www.memverse.com.crt;
        ssl_certificate_key /etc/ssl/localcerts/www.memverse.com.key;
+       ssl_session_cache shared:SSL:10m;
+       ssl_session_timeout 10m;
+       ssl_stapling on;
 
     }
 
@@ -34,10 +38,14 @@ Copy of nginx.conf with SSL support.
        server_name www.memverse.com;
 
        ssl on;
-       ssl_ciphers RC4:HIGH:!aNULL:!MD5;
+       ssl_ciphers ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AESGCM:RSA+AES:RSA+3DES:!aNULL:!MD5:!DSS:!AES256;
        ssl_prefer_server_ciphers on;
+       ssl_protocols SSLv3 TLSv1 TLSv1.1 TLSv1.2;
        ssl_certificate /etc/ssl/localcerts/www.memverse.com.crt;
        ssl_certificate_key /etc/ssl/localcerts/www.memverse.com.key;
+       ssl_session_cache shared:SSL:10m;
+       ssl_session_timeout 10m;
+       ssl_stapling on;
 
        root /home/avitus/memverse.com/current/public;
        access_log /home/avitus/memverse.com/current/log/nginx_access.log main;
