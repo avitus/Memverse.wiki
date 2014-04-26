@@ -1,5 +1,7 @@
 Copy of nginx.conf with SSL support.
 
+    # redirect unencrypted to encrypted
+
     server {
 
        listen 80;
@@ -8,12 +10,28 @@ Copy of nginx.conf with SSL support.
 
     }
 
+    # redirect encrypted non-www to encrypted www
+
     server {
 
-       # listen 80 default deferred;
+       listen 443 ssl;
+       server_name memverse.com;
+       return 301 https://www.memverse.com$request_uri;
+
+       ssl on;
+       ssl_ciphers RC4:HIGH:!aNULL:!MD5;
+       ssl_prefer_server_ciphers on;
+       ssl_certificate /etc/ssl/localcerts/www.memverse.com.crt;
+       ssl_certificate_key /etc/ssl/localcerts/www.memverse.com.key;
+
+    }
+
+    # encrypted www.memverse.com
+
+    server {
+
        listen 443 ssl;
        server_name www.memverse.com;
-       # return 301 https://www.memverse.com$request_uri;
 
        ssl on;
        ssl_ciphers RC4:HIGH:!aNULL:!MD5;
