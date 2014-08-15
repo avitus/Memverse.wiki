@@ -48,7 +48,6 @@ Old Instructions
 After creating DB but before running migrations:
 
     mysql -u root -p[password] memverse_development < iso_country_list.sql
-    mysql -u root -p[password] memverse_development < iso_us_states.sql
     mysql -u root -p[password] memverse_development < memverse_quests.sql
     rake db:migrate
     rake db:seed
