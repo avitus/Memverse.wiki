@@ -27,3 +27,4 @@ launch Jasmine server on port 8888, then go to http://localhost:8888 to run the 
 ## Unit Tests
 
 `bundle exec rspec`
+`bundle exec rspec spec/models/memverse_spec.rb` to run a single spec
