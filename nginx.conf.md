@@ -21,7 +21,7 @@ Copy of current nginx.conf
        ssl on;
        ssl_ciphers ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AESGCM:RSA+AES:RSA+3DES:!aNULL:!MD5:!DSS:!AES256;
        ssl_prefer_server_ciphers on;
-       ssl_protocols SSLv3 TLSv1 TLSv1.1 TLSv1.2;
+       ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
        ssl_certificate /etc/ssl/localcerts/www.memverse.com.crt;
        ssl_certificate_key /etc/ssl/localcerts/www.memverse.com.key;
        ssl_session_cache shared:SSL:10m;
@@ -40,7 +40,7 @@ Copy of current nginx.conf
        ssl on;
        ssl_ciphers ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AESGCM:RSA+AES:RSA+3DES:!aNULL:!MD5:!DSS:!AES256;
        ssl_prefer_server_ciphers on;
-       ssl_protocols SSLv3 TLSv1 TLSv1.1 TLSv1.2;
+       ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
        ssl_certificate /etc/ssl/localcerts/www.memverse.com.crt;
        ssl_certificate_key /etc/ssl/localcerts/www.memverse.com.key;
        ssl_session_cache shared:SSL:10m;
