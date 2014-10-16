@@ -18,11 +18,15 @@ To run tests for a single feature:
 
 `bundle exec cucumber features/badges/earn_consistency_badge.feature --require features`
 
-## Javascript Tests
+## JavaScript Tests
 
-launch Jasmine server on port 8888, then go to http://localhost:8888 to run the tests. 
+* From command line:
 
-`rake jasmine `
+    `RAILS_ENV=test bundle exec rake spec:javascript`
+
+* From browser:
+
+    Navigate to http://localhost:3000/specs while Rails server is running (`bundle exec rails s`).
 
 ## Unit Tests
 
