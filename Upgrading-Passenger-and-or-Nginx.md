@@ -12,11 +12,9 @@ Steps to upgrade Passenger:
 4. Use default prefix directory: /opt/nginx
 5. Add following modules: 
 
---with-http_gzip_static_module
-
---with-http_ssl_module (now default)
-
---with-http_stub_status_module 
+* --with-http_gzip_static_module
+* --with-http_ssl_module
+* --with-http_stub_status_module 
 
 Restart Nginx
 
