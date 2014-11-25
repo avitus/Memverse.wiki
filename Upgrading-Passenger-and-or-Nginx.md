@@ -2,7 +2,7 @@ First, check for update to Nginx source code
 
 1. cd /opt/
 2. sudo wget http://nginx.org/download/nginx-1.6.2.tar.gz  (Check version number, was 1.6.2 as of Dec 2014)
-3. tar -zxvf nginx*
+3. sudo tar -zxvf nginx-1.6.2.tar.gz
 
 Steps to upgrade Passenger:
 
