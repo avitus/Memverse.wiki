@@ -2,7 +2,7 @@ Below are directions for setting up Memverse on a local machine. If you use Wind
 
 * First, clone the repository using:
     git clone git@github.com:avitus/Memverse.git
-* Run 'bundle install'
+* Run 'bundle package --all --path vendor/cache'
 * Create a config/database.yml file with the following:
 
 ===
