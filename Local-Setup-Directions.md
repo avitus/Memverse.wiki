@@ -29,8 +29,8 @@ Below are directions for setting up Memverse on a local machine. If you use Wind
     MemverseApp::Application.config.secret_token    = '9&-9UmoAl?wmgp)~?TDZ#w|uq={aY=Qer3Z<^uB/;B,g+ VuI;V)Cx@bR{_>->r2L-NM.*<R}x))Q1z$WRmqUU:GshQ&5y%[N@6+G9H|*r<m=dSw>A2]@b-4!aj{Zo|C'
     MemverseApp::Application.config.secret_key_base = 'UvrfrC|Qz215,b5z2b2eFIUpDC?:tTC=_)2jiUu|%ql;b_tLH3 (g)|Li^@a HPS;YyR*i w,ySjLV/J2@yh:Lh|*;P!<T{+nEZigb&m(`Z&Mr:ui+Y[Il-p-f-@b|K.'
 
-
-* Run `rake db:setup`
+* Install MySQL: sudo apt-get install mysql-server mysql-client libmysqlclient-dev
+* Run `bundle exec rake db:setup`
 * Run `bundle exec rake utils:create_uberverses`
 * Install redis and start `redis-server` (Only necessary while running Split A/B testing)
 
@@ -38,24 +38,3 @@ How to make Users on the Local Site Admins
 * First you find the object and save it in an object variable. (Example: `@user = User.first` or `@user = User.where(:name => "Test")`.)
 * Then you change the admin attribute: `@user.admin = true`
 * Then you save changes: `@user.save`
-
-Old Instructions
-
-* Create a MySQL database called 'memverse_development' on your local machine.
-
-    mysqladmin -u root -p create memverse_development
-
-After creating DB but before running migrations:
-
-    mysql -u root -p[password] memverse_development < iso_country_list.sql
-    mysql -u root -p[password] memverse_development < memverse_quests.sql
-    rake db:migrate
-    rake db:seed
-    rake bloggity:bootstrap_db
-    rake bloggity:bootstrap_bloggity_assets
-
-* Setup the chat channel per directions on this page: [[Setting up chat channel]]
-* Add yourself as an administrator: First, in mysql, run `INSERT INTO roles VALUES (1, "admin");` then run `INSERT INTO roles_users VALUES (1, 1);`. The first command adds the role with the ID of 1 and the value of "admin"; the second gives the role ID of 1 to the user with the ID of 1. You can adapt these commands as needed.
-* Visit /add_verse to add a verse, and then visit /utils/update_popular_verses to load popular verses.
-
-Note: If you are having trouble registering a new user while on your local machine, try commenting out the code for sending the activation emails in the user_observer model.
