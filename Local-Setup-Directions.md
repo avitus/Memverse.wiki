@@ -17,6 +17,12 @@ Below are directions for setting up Memverse on a local machine. If you use Wind
       socket: /var/run/mysqld/mysqld.sock  
       reconnect: true
 
+    test:
+      adapter: sqlite3
+      database: db/test.sqlite3
+      pool: 5
+      timeout: 5000 
+
 * Create config/initializers/secret_token.rb with the following (you can change the tokens if you like — we use different ones on the server, this is just to make it easy):
 
 ===
