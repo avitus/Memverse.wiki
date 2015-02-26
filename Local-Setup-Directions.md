@@ -29,7 +29,7 @@ Below are directions for setting up Memverse on a local machine. If you use Wind
     MemverseApp::Application.config.secret_token    = '9&-9UmoAl?wmgp)~?TDZ#w|uq={aY=Qer3Z<^uB/;B,g+ VuI;V)Cx@bR{_>->r2L-NM.*<R}x))Q1z$WRmqUU:GshQ&5y%[N@6+G9H|*r<m=dSw>A2]@b-4!aj{Zo|C'
     MemverseApp::Application.config.secret_key_base = 'UvrfrC|Qz215,b5z2b2eFIUpDC?:tTC=_)2jiUu|%ql;b_tLH3 (g)|Li^@a HPS;YyR*i w,ySjLV/J2@yh:Lh|*;P!<T{+nEZigb&m(`Z&Mr:ui+Y[Il-p-f-@b|K.'
 
-* Install MySQL: sudo apt-get install mysql-server mysql-client libmysqlclient-dev
+* Install MySQL: `sudo apt-get install mysql-server mysql-client libmysqlclient-dev`
 * Run `bundle exec rake db:setup`
 * Run `bundle exec rake utils:create_uberverses`
 * Install redis and start `redis-server` (Only necessary while running Split A/B testing)
