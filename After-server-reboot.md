@@ -9,7 +9,7 @@
 
 ## Production Problems
 
-01/04/2016: Redis::CommandError: ERR operation not permitted [Resolved: sudo service redis-server restart]
+    01/04/2016: Redis::CommandError: ERR operation not permitted [Resolved: sudo service redis-server restart]
 
 
    
