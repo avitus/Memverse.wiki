@@ -10,6 +10,8 @@
 ## Production Problems
 
     01/04/2016: Redis::CommandError: ERR operation not permitted [Resolved: sudo service redis-server restart]
+    As of 02/04/2016 we are using Monit to monitor redis-server
+
 
 
    
