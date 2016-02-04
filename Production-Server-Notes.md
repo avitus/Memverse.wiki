@@ -1,0 +1,6 @@
+Monit (for monitoring)
+- Configuration: /etc/monit/monitrc
+- Log file: /var/log/monit.log
+
+Redis
+
