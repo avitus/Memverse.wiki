@@ -44,3 +44,8 @@ How to make Users on the Local Site Admins
 * First you find the object and save it in an object variable. (Example: `@user = User.first` or `@user = User.where(:name => "Test")`.)
 * Then you change the admin attribute: `@user.admin = true`
 * Then you save changes: `@user.save`
+
+To add any other roles:
+* r = Role.find(3)
+* User.find(2) = [r]
+
