@@ -7,8 +7,7 @@ First, check for update to Nginx source code (Use mainline version)
 Steps to upgrade Passenger:
 
 1. sudo passenger-install-nginx-module
-2. Choose the following option 
-* No: I want to customize my Nginx installation. (for advanced users)
+2. Choose 2) No: I want to customize my Nginx installation. (for advanced users)
 3. Source code is located at: /opt/nginx-1.9.11
 4. Use default prefix directory: /opt/nginx
 5. Add following modules: 
