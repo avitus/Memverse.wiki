@@ -2,7 +2,7 @@ First, check for update to Nginx source code (Use mainline version)
 
 1. cd /opt/
 2. sudo wget http://nginx.org/download/nginx-1.9.11.tar.gz  (Check version number, was 1.9.11 as of Feb 2016)
-3. sudo tar -zxvf nginx-1.8.1.tar.gz
+3. sudo tar -zxvf nginx-1.9.11.tar.gz
 
 Steps to upgrade Passenger:
 
