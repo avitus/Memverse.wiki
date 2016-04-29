@@ -4,4 +4,7 @@ Monit (for monitoring)
 
 Redis
 - Configuration: /etc/redis/redis.conf
+- Log file: /var/log/redis.log
+
+
 
