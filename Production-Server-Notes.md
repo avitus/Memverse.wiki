@@ -1,6 +1,16 @@
+# Linode
+
+Nginx
+- Config: /opt/nginx/conf
+- Version: 1.9.11
+
 Monit (for monitoring)
 - Configuration: /etc/monit/monitrc
 - Log file: /var/log/monit.log
+
+Memcached
+- Config: /etc/memcached.conf
+- Memory allocation: 1024MB
 
 Redis
 - Current version: 3.2.0
@@ -8,5 +18,14 @@ Redis
 - Log file: /var/log/redis.log
 - Executable: /usr/local/bin/redis-server
 
+# Digital Ocean
+
+Nginx
+- Config: /etc/nginx/conf
+- Version: 1.10.1
+
+Memcached
+- Config: /etc/memcached.conf
+- Memory allocation: 64MB
 
 
