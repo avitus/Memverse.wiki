@@ -28,4 +28,10 @@ Memcached
 - Config: /etc/memcached.conf
 - Memory allocation: 64MB
 
+Redis
+- Config: /etc/redis
+- Startup: /etc/systemd/system/redis.service
+- Data file: /var/lib/redis/
+- Set to start automatically at server boot
+
 
