@@ -26,7 +26,8 @@ Nginx
 
 Memcached
 - Config: /etc/memcached.conf
-- Memory allocation: 64MB
+- Memory allocation: 1024MB
+- Log: /var/log/memcached.log
 
 Redis
 - Config: /etc/redis
