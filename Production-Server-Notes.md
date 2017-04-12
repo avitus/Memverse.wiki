@@ -35,4 +35,8 @@ Redis
 - Data file: /var/lib/redis/
 - Set to start automatically at server boot
 
+Realm Object Server
+- Config: /etc/realm
+- Log: /var/log/realm-object-server.log
+
 
