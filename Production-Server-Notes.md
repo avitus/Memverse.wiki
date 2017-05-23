@@ -23,6 +23,8 @@ Redis
 Nginx
 - Config: /etc/nginx/conf
 - Version: 1.10.1
+- access_log: /var/log/nginx/access.log
+- error_log: /var/log/nginx/error.log
 
 Memcached
 - Config: /etc/memcached.conf
