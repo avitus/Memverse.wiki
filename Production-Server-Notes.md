@@ -20,6 +20,9 @@ Redis
 
 # Digital Ocean
 
+MySQL
+ - Version: 5.7.20
+
 Nginx
 - Config: /etc/nginx/conf
 - Version: 1.10.1
