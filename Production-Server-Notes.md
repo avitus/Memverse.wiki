@@ -29,6 +29,10 @@ Nginx
 - access_log: /var/log/nginx/access.log
 - error_log: /var/log/nginx/error.log
 
+Passenger
+
+- error_log: /var/log/nginx/error.log
+
 Memcached
 - Config: /etc/memcached.conf
 - Memory allocation: 1024MB
