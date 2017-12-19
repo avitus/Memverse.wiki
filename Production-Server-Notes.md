@@ -1,6 +1,7 @@
 # Digital Ocean
 
-Ruby 2.4.2 (RVM)
+Ruby 
+ - Version: 2.4.2 (RVM)
 
 MySQL
  - Version: 5.7.20
@@ -30,4 +31,6 @@ Realm Object Server
 - Config: /etc/realm
 - Log: /var/log/realm-object-server.log
 
+Log Rotation
+- Config: /etc/logrotate.conf
 
