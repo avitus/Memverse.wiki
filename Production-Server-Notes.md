@@ -34,3 +34,6 @@ Realm Object Server
 Log Rotation
 - Config: /etc/logrotate.conf
 
+SSL Certificates
+- 2018-03-01: GeoTrust
+
