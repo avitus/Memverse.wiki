@@ -1,4 +1,6 @@
-Note: it is a good idea to run bundle exec rake db:test:prepare occasionally.
+Note: it is a good idea to occasionally run:
+
+`bundle exec rake db:test:prepare`
 
 ## Integration Tests
 
