@@ -6,11 +6,6 @@
 * Run `bundle exec rake utils:create_uberverses`
 * Install redis and start `redis-server &`
 
-How to make admin users in the dev environment
-* First you find the object and save it in an object variable. (Example: `@user = User.first` or `@user = User.where(:name => "Test")`.)
-* Then you change the admin attribute: `@user.admin = true`
-* Then you save changes: `@user.save`
-
 To add any other roles:
 * r = Role.find(3)
 * User.find(2) = [r]
