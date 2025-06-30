@@ -2,6 +2,7 @@
     git clone git@github.com:avitus/Memverse.git
 * Run 'bundle install'
 * Install MySQL: `sudo apt-get install mysql-server mysql-client libmysqlclient-dev`
+* Install NodeJS using NVM
 * Run `bundle exec rake db:setup`
 * Run `bundle exec rake utils:create_uberverses`
 * Install redis and start `redis-server &`
