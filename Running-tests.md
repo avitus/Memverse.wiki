@@ -32,7 +32,7 @@ To run tests for a single feature:
 
 ## Unit Tests
 
-`bundle exec rspec`
+`RAILS_ENV=test bundle exec rspec --format documentation`
 
 or to run a single spec
 
